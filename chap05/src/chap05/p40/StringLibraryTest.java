@@ -68,6 +68,29 @@ public class StringLibraryTest {
 		String[] strArray = str16.split(",| |/");
 		for (int i = 0; i < strArray.length; i++) {
 			System.out.printf("strArray[%d] = %s \n", i, strArray[i]);	
+			
+		// 13. trim(String) : 앞뒤에 빈공간이 있으면 삭제하는 기능
+		String str17 = new String("     Hello jmr     ");
+		System.out.printf("**%s**\n", str17);
+		System.out.printf("**%s**\n", str17.trim());
+		
+		// 14. 객체(문자열)비교는 == 이것으로 안됨, 무조건 다른방법(함수)으로 해야함 
+		String str18 = new String("java");
+		String str19 = new String("java");
+		String str20 = "java";
+		String str21 = "java";
+		
+		System.out.printf("str18 == str19 결과 %b \n", str18 == str19);
+		System.out.printf("str20 == str21 결과 %b \n", str20 == str21);
+		System.out.printf("str18 == str19 내용가지고 비교 결과 %b \n", str18.equals(str19));
+		System.out.printf("str18 == str20 내용가지고 비교 결과 %b \n", str18.equals(str20));
+		
+		// 15. equalsIgnoreCase : 서로다른 문자열을 대소문자와 상관없이 비교하는 방법
+		String str22 = new String("JAVA");
+		String str23 = new String("java");
+		System.out.printf("str22.equals(str23) 결과 %b \n", str22.equals(str23));
+		System.out.printf("str22.equalsIgnoreCase(str23) 결과 %b \n", str22.equalsIgnoreCase(str23));
+		
 		}
 	}
 }
