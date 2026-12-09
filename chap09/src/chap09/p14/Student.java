@@ -67,6 +67,7 @@ public class Student {
 
 	public static void setSchoolName(String schoolName) {
 		Student.schoolName = schoolName;
+		System.out.println(studentObjectCount);
 	}
 
 	public int total() {
