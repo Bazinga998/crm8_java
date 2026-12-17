@@ -10,8 +10,11 @@ public class Exam07 {
 
 	public static void main(String[] args) {
 
+		//무한루프
 		//예외 설정
 		//1. 키보드 입력
+	while (true) {
+		
 		Scanner scan = new Scanner(System.in);
 		System.out.print("국어: ");
 		String kor = scan.nextLine();
@@ -26,19 +29,24 @@ public class Exam07 {
 			int eng1 = Integer.parseInt(eng);
 			int math1 = Integer.parseInt(math);
 			
-			//3. 각 총합과 평균점수 출력
+			//3. 점수 범위 확인
+			if (!((kor1 >= 0 && kor1 <= 100)&& 
+					(eng1 >= 0 && eng1 <= 100)&& 
+					(math1 >= 0 && math1 <= 100))) {
+				System.out.println("0~100 사이로 다시 입력해주세요.");
+				continue;
+			}
+			
+			//4. 각 총합과 평균점수 출력
 			int sum = kor1+eng1+math1;
 			double avg = (kor1+eng1+math1) / 3.0; 
 			
 			System.out.printf("총합: %d \n", sum);
 			System.out.printf("평균: %.2f \n", avg);
 			
-			//4. 총합 40점이상, 평균 60점 이상 합격으로 출력
-			if (sum >= 40 && avg >= 60) {
-				System.out.println("합격");
-			} else {
-				System.out.println("불합격");
-			}
+			//5. 총합 40점이상, 평균 60점 이상 합격으로 출력
+			String result = (sum >= 40 && avg >= 60.0) ? "합격" : "불합격";
+			System.out.println(result);
 			
 		} catch (NumberFormatException e) {
 			System.out.println("숫자를 입력하세요.");
@@ -46,9 +54,9 @@ public class Exam07 {
 			System.out.printf("예외 발생 %s \n", e.toString());
 		}
 		
-		//5. 종료
+		//6. 종료
 		scan.close();
 		System.out.println("The end");
 	}
-
+	}
 }
