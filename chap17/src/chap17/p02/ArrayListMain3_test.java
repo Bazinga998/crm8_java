@@ -101,6 +101,11 @@ public class ArrayListMain3_test {
 		String[] strArr4 = new String[]{"다", "라", "바"};
 		ArrayList<String> al6 = new ArrayList<String>(Arrays.asList(strArr4));
 		System.out.printf("ArrayList : %s \n", al6.toString());
+		
+		//18. List 내용중에 원하는 객체가 있는지 체크하는 함수
+		//contians(Object obj)
+		System.out.printf(" al5.contains(\"바\") : %s \n", al5.contains("바"));
+		System.out.printf(" al5.contains(\"가\") : %s \n", al5.contains("가"));
 	}
 }
 
