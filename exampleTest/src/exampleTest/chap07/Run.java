@@ -5,7 +5,7 @@ import java.util.Set;
 
 public class Run {
 	// 상수(커트라인: 60점)
-	public static final int CUT_LINE;
+	public static final int CUT_LINE; 
 	static {
 		CUT_LINE = 60;
 	}
